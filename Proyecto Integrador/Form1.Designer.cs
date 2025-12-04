@@ -74,7 +74,8 @@
             this.btnIniciarSesion.TabIndex = 10;
             this.btnIniciarSesion.Text = "Iniciar sesión";
             this.btnIniciarSesion.UseVisualStyleBackColor = false;
-            this.btnIniciarSesion.Click += new System.EventHandler(this.button2_Click);
+            this.btnIniciarSesion.Click += new System.EventHandler(this.btnIniciarSesion_Click);
+
             // 
             // txtContraseña
             // 
@@ -107,7 +108,7 @@
             this.btnCrearCuenta.TabIndex = 7;
             this.btnCrearCuenta.Text = "Crear Cuenta";
             this.btnCrearCuenta.UseVisualStyleBackColor = false;
-            this.btnCrearCuenta.Click += new System.EventHandler(this.button1_Click_1);
+            this.btnCrearCuenta.Click += new System.EventHandler(this.btnCrearCuenta_Click);
             // 
             // label3
             // 
