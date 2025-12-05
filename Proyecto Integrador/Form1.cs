@@ -105,7 +105,8 @@ namespace Proyecto_Integrador
             {
                 MessageBox.Show("Inicio de sesión exitoso.");
 
-                // Abrir formulario de admin (cámbialo por el nombre real)
+                // Para entrar al lobby del administrador
+                            
                 LobiAdmin admin = new LobiAdmin();
                 admin.Show();
                 this.Hide();
